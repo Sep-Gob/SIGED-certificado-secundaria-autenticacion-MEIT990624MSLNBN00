@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-MEIT990624MSLNBN00
+MEIT990624MSLNBN00
